@@ -239,21 +239,21 @@
       el.textContent = text;
     }
 
-    function getDefaultEvents() {
-      const today = new Date().toISOString().slice(0, 10);
-      return [
-        {
-          id: "evt-" + crypto.randomUUID().slice(0, 8),
-          title: "Year-End Production Briefing",
-          date: today,
-          status: "Preparing",
-          location: "Main Hall",
-          prep: [{ id: "p1", label: "Confirm stage run-of-show", status: "Scheduled" }],
-          materials: [{ id: "m1", label: "Wireless mics & HDMI cables", qty: "4 sets", status: "Preparing" }],
-          tasks: [{ id: "t1", label: "Audio check & cue sheet", assignee: "Tech Lead", status: "Preparing" }]
-        }
-      ];
-    }
+//    function getDefaultEvents() {
+//      const today = new Date().toISOString().slice(0, 10);
+//      return [
+//        {
+//          id: "evt-" + crypto.randomUUID().slice(0, 8),
+//          title: "Christmas Day",
+//          date: 2026-12-25,
+//          status: "Scheduled",
+//          location: "Christian World",
+//          prep: [{ id: "p1", label: "Confirm stage run-of-show", status: "Scheduled" }],
+//          materials: [{ id: "m1", label: "Wireless mics & HDMI cables", qty: "4 sets", status: "Preparing" }],
+//          tasks: [{ id: "t1", label: "Audio check & cue sheet", assignee: "Tech Lead", status: "Preparing" }]
+//        }
+//      ];
+//    }
 
     // =========================================================================
     // 2. SUPABASE PERSISTENCE LAYER
